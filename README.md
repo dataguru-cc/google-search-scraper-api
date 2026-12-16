@@ -76,31 +76,52 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "total_time_taken": 0.0,
-  "ads": [
-    {
-      "title": "string",
-      "link": "https://example.com/..."
-    }
-  ],
+  "total_time_taken": 4.18,
+  "ads": [],
   "images_results": [
     {
-      "title": "string",
-      "image": "string",
-      "source": "string",
-      "original": "string",
-      "link": "https://example.com/...",
-      "original_height": 0,
-      "original_width": 0,
-      "original_size": "string",
-      "know_more_link": "https://example.com/...",
-      "rank": 0
+      "title": "Golden Retriever: Pros, Cons & Diet Guide | Ollie",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe1mLcW_M8xRI0J5UcnG6soPw9kd8XQOgz7Y4sOLFZoA&s=10",
+      "source": "blog.ollie.com",
+      "original": "https://blog.ollie.com/wp-content/uploads/250506_Livingroom_SHOT-10_0173_FR-scaled.jpg",
+      "link": "https://blog.ollie.com/breed-deets-golden-retriever/",
+      "original_height": 1707,
+      "original_width": 2560,
+      "original_size": "522KB",
+      "know_more_link": "https://www.google.com/search/about-this-image?img=H4sIAAAAAAAA_wEYAOf_ChYIoPekj-aVpYupARD5lKqYhdv1_OQBi7fKShgAAAA%3D&q=https://blog.ollie.com/breed-deets-golden-retriever/&ctx=iv&hl=en-US",
+      "rank": 1
+    },
+    {
+      "title": "Golden Retriever - Wikipedia",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf_h7fhJjUw5NqBTiW32gyszhvIIOiJhqudMMLEgn6eQ&s=10",
+      "source": "en.wikipedia.org",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Golden_Retriever_Dukedestiny01_drvd.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "link": "https://en.wikipedia.org/wiki/Golden_Retriever",
+      "original_height": 515,
+      "original_width": 652,
+      "original_size": "162KB",
+      "know_more_link": "https://www.google.com/search/about-this-image?img=H4sIAAAAAAAA_-MS4Zi4fe601ataPnkLzO9omP1216FnJQBzqlhUFgAAAA%3D%3D&q=https://en.wikipedia.org/wiki/Golden_Retriever&ctx=iv&hl=en-US",
+      "rank": 2
+    },
+    {
+      "title": "Golden Retriever Dog Breed & Adoption Info | Petfinder",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGLD7IBfZXcCciGqsdsHOzf_k4lkcbS9dAjUmtcOPgYg&s=10",
+      "source": "www.petfinder.com",
+      "original": "https://consumer-cms.petfinder.com/sites/default/files/images/content/Golden%20Retriever%201.jpg",
+      "link": "https://www.petfinder.com/dogs-and-puppies/breeds/golden-retriever/",
+      "original_height": 5394,
+      "original_width": 6447,
+      "original_size": "2.2MB",
+      "know_more_link": "https://www.google.com/search/about-this-image?img=H4sIAAAAAAAA_-MS5ehsWfez987ODW8YBc7POLzi__vGmSEAZB0RTBcAAAA%3D&q=https://www.petfinder.com/dogs-and-puppies/breeds/golden-retriever/&ctx=iv&hl=en-US",
+      "rank": 3
     }
   ],
   "pagination": {
-    "current": "string",
-    "next": "string",
-    "page_no": {}
+    "current": "1",
+    "next": "https://www.google.com/search?q=golden+retriever&sca_esv=735863b49be0b17d&udm=2&hl=en&gl=us&sxsrf=AKL5yDhV9C5i52MQ3SoGmQYZr57QLYcRUg:1797340009865&ei=aTsha-ulNKHVkdUP0O656Qs&start=10&sa=N",
+    "page_no": {
+      "2": "https://www.google.com/search?q=golden+retriever&sca_esv=735863b49be0b17d&udm=2&hl=en&gl=us&sxsrf=AKL5yDhV9C5i52MQ3SoGmQYZr57QLYcRUg:1797340009865&ei=aTsha-ulNKHVkdUP0O656Qs&start=10&sa=N"
+    }
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
@@ -151,76 +172,168 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "search_information": {
-    "query_displayed": "string",
-    "url": "https://example.com/..."
+    "query_displayed": "artificial intelligence",
+    "url": "https://news.google.com/search?q=artificial+intelligence&hl=en-US&gl=US&ceid=US:en"
   },
   "menu_links": [
     {
-      "title": "string",
-      "topic_token": "string",
-      "link": "https://example.com/..."
+      "title": "U.S.",
+      "topic_token": "CAAqIggKIhxDQkFTRHdvSkwyMHZNRGxqTjNjd0VnSmxiaWdBUAE",
+      "link": "https://news.google.com/topics/CAAqIggKIhxDQkFTRHdvSkwyMHZNRGxqTjNjd0VnSmxiaWdBUAE?hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "title": "World",
+      "topic_token": "CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx1YlY4U0FtVnVHZ0pWVXlnQVAB",
+      "link": "https://news.google.com/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx1YlY4U0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "title": "Local",
+      "topic_token": "CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE",
+      "link": "https://news.google.com/topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE?hl=en-US&gl=US&ceid=US:en"
     }
   ],
   "news_results": [
     {
-      "title": "string",
-      "snippet": "string",
-      "author": "string",
-      "source": "string",
-      "lastUpdated": "string",
-      "url": "https://example.com/...",
-      "link": "https://example.com/...",
-      "redirect_link": "https://example.com/...",
-      "imgSrc": "string",
-      "thumbnail": "string",
-      "favicon": "string",
-      "icon": "string",
-      "authors": [
-        "string"
-      ],
-      "date": "2026-01-01T12:00:00Z",
-      "rank": 0
+      "title": "Stubb warned the G20 of a possible artificial intelligence disaster within six months",
+      "snippet": "Stubb warned the G20 of a possible artificial intelligence disaster within six months Українські Національні Новини (УНН)",
+      "author": "",
+      "source": "Українські Національні Новини (УНН)",
+      "lastUpdated": "Dec 14, 2026",
+      "url": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+      "link": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+      "redirect_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0hCcWhsb0N4OFA2a2JxRktnYVczek5wLVpSRFJ3NEkwaTd2dzlSRVVuMkdxdkg4SlZKVGNSbm1Wb2RGY3IzSkNmVUdkSVFOOWc2UW9pNG9ZUTJWMGpsQ2RfSEtfc1hhRDRDY1pVZjVmc1g5b3M4Mmk1QmQ2WXpBdXdyX0RyNkl2VWJHYWVRSHVfcDQ4c2hGX9IBlwFBVV95cUxOV1M1eXhGNzVvOF9nczV1OE1JejlacnF1ejBKbjM5WTVRZUNab0hqTGZGZGhXdlNRYnFJd3VENFZWWkREREpsRDZuN21Pb2tGYzNhREptdUoyQWlVY0liWXYxeVNIWld4XzJ2VkE5Y3NZUk9Vd0lod3NuVDlhQ3dsaF85T0FWX2lOaGliWFBHT2lFTzJwU1VZ?oc=5",
+      "imgSrc": "",
+      "thumbnail": "",
+      "favicon": "https://www.google.com/s2/favicons?domain=unn.ua",
+      "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://unn.ua&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "authors": [],
+      "date": "2026-12-14T18:21:33.000Z",
+      "rank": 1
+    },
+    {
+      "title": "Even AI agents get distracted by video games, study finds",
+      "snippet": "Even AI agents get distracted by video games, study finds The Guardian",
+      "author": "",
+      "source": "The Guardian",
+      "lastUpdated": "Dec 15, 2026",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+      "redirect_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
+      "imgSrc": "",
+      "thumbnail": "",
+      "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com",
+      "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://theguardian.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "authors": [],
+      "date": "2026-12-15T10:00:00.000Z",
+      "rank": 2
+    },
+    {
+      "title": "Dangerous AI incident could be weeks away, warns PM",
+      "snippet": "Dangerous AI incident could be weeks away, warns PM BBC",
+      "author": "",
+      "source": "BBC",
+      "lastUpdated": "Dec 15, 2026",
+      "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+      "link": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+      "redirect_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5",
+      "imgSrc": "",
+      "thumbnail": "",
+      "favicon": "https://www.google.com/s2/favicons?domain=bbc.com",
+      "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://bbc.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "authors": [],
+      "date": "2026-12-15T10:49:58.000Z",
+      "rank": 3
     }
   ],
   "articles": [
     {
       "article_data": {
-        "headline": "string",
-        "publisher_name": "string",
-        "publisher_favicon_logo": "string",
-        "publication_datetime": "string",
-        "original_story_url": "https://example.com/...",
-        "thumbnail_image": "string",
-        "author": "string",
+        "headline": "Stubb warned the G20 of a possible artificial intelligence disaster within six months",
+        "publisher_name": "Українські Національні Новини (УНН)",
+        "publisher_favicon_logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://unn.ua&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "publication_datetime": "2026-12-14T18:21:33Z",
+        "original_story_url": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+        "thumbnail_image": null,
+        "snippet": "Stubb warned the G20 of a possible artificial intelligence disaster within six months Українські Національні Новини (УНН)",
+        "author": "",
         "topic_tags": [
-          "string"
+          "artificial intelligence"
         ],
-        "related_coverage_clusters": [
-          "string"
+        "related_coverage_clusters": [],
+        "title": "Stubb warned the G20 of a possible artificial intelligence disaster within six months",
+        "source": "Українські Національні Новини (УНН)",
+        "lastUpdated": "Dec 14, 2026",
+        "url": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+        "link": "https://unn.ua/en/news/stubb-warned-the-g20-about-a-possible-ai-catastrophe-within-six-months",
+        "redirect_link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY0hCcWhsb0N4OFA2a2JxRktnYVczek5wLVpSRFJ3NEkwaTd2dzlSRVVuMkdxdkg4SlZKVGNSbm1Wb2RGY3IzSkNmVUdkSVFOOWc2UW9pNG9ZUTJWMGpsQ2RfSEtfc1hhRDRDY1pVZjVmc1g5b3M4Mmk1QmQ2WXpBdXdyX0RyNkl2VWJHYWVRSHVfcDQ4c2hGX9IBlwFBVV95cUxOV1M1eXhGNzVvOF9nczV1OE1JejlacnF1ejBKbjM5WTVRZUNab0hqTGZGZGhXdlNRYnFJd3VENFZWWkREREpsRDZuN21Pb2tGYzNhREptdUoyQWlVY0liWXYxeVNIWld4XzJ2VkE5Y3NZUk9Vd0lod3NuVDlhQ3dsaF85T0FWX2lOaGliWFBHT2lFTzJwU1VZ?oc=5",
+        "imgSrc": "",
+        "thumbnail": "",
+        "favicon": "https://www.google.com/s2/favicons?domain=unn.ua",
+        "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://unn.ua&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "authors": [],
+        "date": "2026-12-14T18:21:33.000Z",
+        "rank": 1
+      }
+    },
+    {
+      "article_data": {
+        "headline": "Even AI agents get distracted by video games, study finds",
+        "publisher_name": "The Guardian",
+        "publisher_favicon_logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://theguardian.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "publication_datetime": "2026-12-15T10:00:00Z",
+        "original_story_url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "thumbnail_image": null,
+        "snippet": "Even AI agents get distracted by video games, study finds The Guardian",
+        "author": "",
+        "topic_tags": [
+          "artificial intelligence"
         ],
-        "title": "string",
-        "snippet": "string",
-        "source": "string",
-        "lastUpdated": "string",
-        "url": "https://example.com/...",
-        "link": "https://example.com/...",
-        "redirect_link": "https://example.com/...",
-        "imgSrc": "string",
-        "thumbnail": "string",
-        "favicon": "string",
-        "icon": "string",
-        "authors": [
-          "string"
+        "related_coverage_clusters": [],
+        "title": "Even AI agents get distracted by video games, study finds",
+        "source": "The Guardian",
+        "lastUpdated": "Dec 15, 2026",
+        "url": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "link": "https://www.theguardian.com/technology/2026/dec/15/ai-cyber-attacks-distracted-video-games-study-tetris-frogger-pong",
+        "redirect_link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGN6MGJmTk5WS0gxUFVzbF9nX0NSbExYQzJKMGtYbERTUWwycGEzYWpYQzRjaHAwN1gtYXJ3SkgtZ2kzcGhVdWpkZV9wV1g4eTZJSGlDdGlfamJfNFFKR0VjVDNqY2U5Z0pNd0RiT21zaFhXajVlRmE2a1VXcnRfTC1NWXJGUmdBRXowb2EyR0o4OVJEZEEwQzc0RGtwY2U3Y0I1dmxvQ0p3dFpsM1dNNjR0cFlIM3M?oc=5",
+        "imgSrc": "",
+        "thumbnail": "",
+        "favicon": "https://www.google.com/s2/favicons?domain=theguardian.com",
+        "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://theguardian.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "authors": [],
+        "date": "2026-12-15T10:00:00.000Z",
+        "rank": 2
+      }
+    },
+    {
+      "article_data": {
+        "headline": "Dangerous AI incident could be weeks away, warns PM",
+        "publisher_name": "BBC",
+        "publisher_favicon_logo": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://bbc.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "publication_datetime": "2026-12-15T10:49:58Z",
+        "original_story_url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+        "thumbnail_image": null,
+        "snippet": "Dangerous AI incident could be weeks away, warns PM BBC",
+        "author": "",
+        "topic_tags": [
+          "artificial intelligence"
         ],
-        "date": "2026-01-01T12:00:00Z",
-        "rank": 0
+        "related_coverage_clusters": [],
+        "title": "Dangerous AI incident could be weeks away, warns PM",
+        "source": "BBC",
+        "lastUpdated": "Dec 15, 2026",
+        "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+        "link": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+        "redirect_link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zLTJyNWJvNldCNi0ydy1yQkV1S2VweXBSZVFuQ2thN3hMVndNNjh1SDdCekhIcEpGS3FZOUhVMEtfRllmWFhhcmpoYV9oSEVwd3E2d2pYVFpGX0U?oc=5",
+        "imgSrc": "",
+        "thumbnail": "",
+        "favicon": "https://www.google.com/s2/favicons?domain=bbc.com",
+        "icon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://bbc.com&client=NEWS_360&size=96&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+        "authors": [],
+        "date": "2026-12-15T10:49:58.000Z",
+        "rank": 3
       }
     }
   ],
-  "pagination": {
-    "current": "string",
-    "next": "string"
-  },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -268,90 +381,110 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "search_information": {
-    "time_taken": 0.0,
+    "time_taken": 0.25,
     "total_results": 0,
-    "query_displayed": "string",
-    "organic_results_state": "string",
+    "query_displayed": "eiffel tower",
+    "organic_results_state": "Results for exact spelling",
     "original_query_yields_zero_results": false,
-    "url": "https://example.com/..."
+    "url": "https://www.google.com/search?q=eiffel+tower&oq=eiffel+tower&gl=us&hl=en"
   },
-  "total_time_taken": 0.0,
-  "ai_overview": {
-    "text_blocks": [
-      {
-        "type": "heading",
-        "snippet": "string",
-        "snippet_highlighted_words": [
-          "string"
-        ],
-        "list": [
-          {
-            "snippet": "string"
-          }
-        ]
-      }
-    ],
-    "references": [
-      {
-        "title": "string",
-        "link": "https://example.com/...",
-        "source": "string"
-      }
-    ]
-  },
-  "inline_images": [
-    {
-      "source": "string",
-      "thumbnail": "string",
-      "title": "string",
-      "link": "https://example.com/..."
-    }
-  ],
+  "total_time_taken": 19.53,
   "inline_videos": [
     {
-      "title": "string",
-      "source": "string",
-      "date": "2026-01-01T12:00:00Z",
-      "thumbnail": "string",
-      "platform": "string",
-      "duration": "string",
-      "position": 0
+      "title": "The Tower Paris Tried to Destroy | How Was It Built? YouTube · Diversity FL 1 week ago",
+      "source": "YouTube",
+      "date": "1 week ago",
+      "thumbnail": "data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+      "platform": "YouTube",
+      "duration": "10:51",
+      "position": 1
+    },
+    {
+      "title": "Eiffel Tower — Full History | Paris, France YouTube · Param Kaur 1 month ago",
+      "source": "YouTube",
+      "date": "1 month ago",
+      "thumbnail": "data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+      "platform": "YouTube",
+      "duration": "3:49",
+      "position": 2
+    },
+    {
+      "title": "The Eiffel Tower: The Entire History in 10 Minutes YouTube · History in Minutes 1 week ago",
+      "source": "YouTube",
+      "date": "1 week ago",
+      "thumbnail": "data:image/gif;base64,R0lGODlhAQABAIAAAP///////yH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==",
+      "platform": "YouTube",
+      "duration": "8:09",
+      "position": 3
     }
   ],
   "organic_results": [
     {
-      "title": "string",
-      "link": "https://example.com/...",
-      "domain": "string",
-      "displayed_link": "https://example.com/...",
-      "favicon": "string",
-      "source": "string",
-      "snippet": "string",
+      "title": "The Eiffel Tower: A Globally Recognized Parisian Icon",
+      "link": "https://www.google.com/goto?url=CAESkQEBxCJF11Kg3wW8wHNWnPXammNNeot1GlJeUXAYlXP7V1du58PHPqMBr9fX_eatyHzg8dZEwaTXhzKWbc2Rizwr40XdpXYN-R41VL2dqkmgxn0f1APsqNmBX1SGAILaNU69IFrTImITOgd7CDOmbFxfo4P_tD4Fu8rajsuiLkSFKhFGHFTBrPTR7U84TZw8_h_p&gsessionid=aSuCZlMhQSMswTsfNSap3Er9i0-rFSdrDfeYvtRucWtuYdZnqOWRTw",
+      "domain": "jetsetteralerts.com",
+      "displayed_link": "https://www.jetsetteralerts.com",
+      "favicon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://jetsetteralerts.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "source": "Jetsetter Alerts",
+      "snippet": "Built for the 1889 World's Fair , this marvel of engineering offers stunning views, unique dining experiences, and seasonal displays that captivate tourists",
       "highlighted_keywords": [
-        "string"
+        "Built for the 1889 World's Fair"
       ],
-      "inline_snippet": "string",
-      "rank": 0,
-      "page_rank": 0,
-      "redirect_link": "https://example.com/..."
-    }
-  ],
-  "related_searches": [
+      "inline_snippet": null,
+      "rank": 1,
+      "page_rank": 1,
+      "redirect_link": "https://www.google.com/goto?url=CAESkQEBxCJF11Kg3wW8wHNWnPXammNNeot1GlJeUXAYlXP7V1du58PHPqMBr9fX_eatyHzg8dZEwaTXhzKWbc2Rizwr40XdpXYN-R41VL2dqkmgxn0f1APsqNmBX1SGAILaNU69IFrTImITOgd7CDOmbFxfo4P_tD4Fu8rajsuiLkSFKhFGHFTBrPTR7U84TZw8_h_p&gsessionid=aSuCZlMhQSMswTsfNSap3Er9i0-rFSdrDfeYvtRucWtuYdZnqOWRTw"
+    },
     {
-      "query": "string",
-      "link": "https://example.com/..."
+      "title": "Eiffel Tower: The Ultimate Visitor's Guide",
+      "link": "https://www.google.com/goto?url=CAESbAHEIkXXjli8G22iOgvILJrxkHqHr5pH39OAnqSZmE68_-z6dPjGriUZxKS1FZ1FWWrYqTNYY-kIi1UmOSwhfq_pl3C6vX7ecXcFWYJn72r0O8AX66k7_07tnDowp4ekOeZnidGftG5qAXDoGA&gsessionid=aSuCZlMhQSMswTsfNSap3Er9i0-rFSdrDfeYvtRucWtuYdZnqOWRTw",
+      "domain": "headout.com",
+      "displayed_link": "https://www.headout.com",
+      "favicon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://headout.com&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "source": "Headout",
+      "snippet": "Mar 5, 2020 — You can scale the Tower in almost 20-30 minutes , The stairs are open from 9:30 AM to 6:30 PM. Tower is open until 12:45 am. climb 328 steps to",
+      "highlighted_keywords": [
+        "You can scale the Tower in almost 20-30 minutes"
+      ],
+      "inline_snippet": null,
+      "rank": 3,
+      "page_rank": 3,
+      "redirect_link": "https://www.google.com/goto?url=CAESbAHEIkXXjli8G22iOgvILJrxkHqHr5pH39OAnqSZmE68_-z6dPjGriUZxKS1FZ1FWWrYqTNYY-kIi1UmOSwhfq_pl3C6vX7ecXcFWYJn72r0O8AX66k7_07tnDowp4ekOeZnidGftG5qAXDoGA&gsessionid=aSuCZlMhQSMswTsfNSap3Er9i0-rFSdrDfeYvtRucWtuYdZnqOWRTw"
+    },
+    {
+      "title": "Eiffel Tower Paris: Tickets, Opening Hours & Tips",
+      "link": "https://www.google.com/goto?url=CAESegHEIkXXTRwEiq6P0tyhDelBrqDa59ysB4xoQ3oiWxlwPVILN7Hslo8VUYxpEmOgjvlsVekc_8kEjGFnKCDofWLEXeLyFs-EiLHISmuZvq856JqeyEtBdcaL_ufHbirXnHU3YfEHmKoRr-AiIdthzj5PHzUaWgFwmqob&gsessionid=aSuCZlMhQSMswTsfNSap3Er9i0-rFSdrDfeYvtRucWtuYdZnqOWRTw",
+      "domain": "discoverparis.info",
+      "displayed_link": "https://www.discoverparis.info",
+      "favicon": "https://encrypted-tbn0.gstatic.com/faviconV2?url=https://discoverparis.info&client=AIM&size=128&type=FAVICON&fallback_opts=TYPE,SIZE,URL",
+      "source": "discoverparis.info",
+      "snippet": "The Eiffel Tower is the tallest structure in Paris and the city's most visited paid attraction, drawing nearly seven million visitors a year. Read more",
+      "highlighted_keywords": [
+        "The Eiffel Tower is the tallest structure in Paris"
+      ],
+      "inline_snippet": "4.2",
+      "rank": 7,
+      "page_rank": 7,
+      "redirect_link": "https://www.google.com/goto?url=CAESegHEIkXXTRwEiq6P0tyhDelBrqDa59ysB4xoQ3oiWxlwPVILN7Hslo8VUYxpEmOgjvlsVekc_8kEjGFnKCDofWLEXeLyFs-EiLHISmuZvq856JqeyEtBdcaL_ufHbirXnHU3YfEHmKoRr-AiIdthzj5PHzUaWgFwmqob&gsessionid=aSuCZlMhQSMswTsfNSap3Er9i0-rFSdrDfeYvtRucWtuYdZnqOWRTw"
     }
   ],
   "dmca_message": {
-    "text": "string",
-    "links": [
-      "string"
-    ]
+    "text": "",
+    "links": []
   },
   "pagination": {
-    "current": "string",
-    "next": "string",
-    "page_no": {}
+    "current": "1",
+    "next": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=10&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8NMDegQIZRAU",
+    "page_no": {
+      "2": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=10&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAE",
+      "3": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=20&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAG",
+      "4": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=30&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAI",
+      "5": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=40&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAK",
+      "6": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=50&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAM",
+      "7": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=60&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAO",
+      "8": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=70&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAQ",
+      "9": "https://www.google.com/search?q=eiffel+tower&sca_esv=735863b49be0b17d&hl=en&gl=us&sxsrf=AKL5yDi0r1pp83rYswsb9wHjd301vJlIuw:1797340831161&ei=nz4ha6n4CMLKkPIPt820uAg&start=80&sa=N&sstk=AYl2yk8oYFfKmF2tT43_vIYcxNsk2iXJbIF2ydO6XAA0nxi93B0DBgmJAp3B9W5HvxozH-c__rjd9utm25o8fR93GQfKOmJ0BQuxNw&ved=2ahUKEwjpw5-uwNWYAxVCJUQIHbcmDYcQ8tMDegQIZRAS"
+    }
   },
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
@@ -402,24 +535,64 @@ Values are type placeholders from the API's published schema, not real data.
   "data": [
     {
       "product_feed": {
-        "product_title": "string",
-        "product_id": "1234567890",
+        "product_title": "Sony WH-1000XM5SA Wireless Noise-Cancelling Headphones",
+        "product_id": null,
         "thumbnail_images": [
-          "string"
+          "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQkO9AZPWL1MOE0Q6owCXai09uBoOAA4UXexE71JWPrndCqqvvfrOcaJxcSV16W4WiF_8nbINKfRKcuAxTxqTVyQbEc2HcwGu_2KEf0yrGqydC1idAwub5M9A"
         ],
-        "direct_merchant_links": [
-          "string"
-        ],
-        "base_price": "string",
+        "direct_merchant_links": [],
+        "base_price": "$241.08",
         "shipping_cost": 0.0,
-        "total_calculated_price": "string",
+        "total_calculated_price": "$241.08",
         "currency": "USD",
-        "seller_store_name": "string",
-        "merchant_rating": 0.0,
-        "product_rating": 0.0,
-        "stock_status": "In stock",
+        "seller_store_name": "eBay - super000170",
+        "merchant_rating": null,
+        "product_rating": 4.4,
+        "stock_status": null,
         "discount_badges": [
-          "string"
+          "5% OFF"
+        ]
+      }
+    },
+    {
+      "product_feed": {
+        "product_title": "Sony headphones wh1000xm5",
+        "product_id": null,
+        "thumbnail_images": [
+          "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQtYZmsYO4Wpaw_pSjecDxGFuRg6i3RgLFZN5lGMqdISMVX7cUugb4f8Lv7nNiSw_J743cMicyW3HWToVgfRktiXi49BpKIw2EXE6e_0OBCagViqSRt4aGi"
+        ],
+        "direct_merchant_links": [],
+        "base_price": "$200.00",
+        "shipping_cost": 0.0,
+        "total_calculated_price": "$200.00",
+        "currency": "USD",
+        "seller_store_name": "Poshmark",
+        "merchant_rating": null,
+        "product_rating": 4.6,
+        "stock_status": null,
+        "discount_badges": [
+          "36% OFF"
+        ]
+      }
+    },
+    {
+      "product_feed": {
+        "product_title": "Sony WH-1000XM5 Wireless Noise-Canceling Over-the-Ear Headphones - Silver - Electronics | Size: s",
+        "product_id": null,
+        "thumbnail_images": [
+          "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSMsAJ_W2hsmoWNT2SnUijxzTqYURfv3bE_FP7r6pIUTavxLdPIYFVFCPz-ifHbd9U4KDbS9ZijtmiDlpluPRnKT4eMyeZ6"
+        ],
+        "direct_merchant_links": [],
+        "base_price": "$119.00",
+        "shipping_cost": 0.0,
+        "total_calculated_price": "$119.00",
+        "currency": "USD",
+        "seller_store_name": "Mercari",
+        "merchant_rating": null,
+        "product_rating": 4.6,
+        "stock_status": null,
+        "discount_badges": [
+          "7% OFF"
         ]
       }
     }
