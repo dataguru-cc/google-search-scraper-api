@@ -2,7 +2,7 @@
 
 Scrape Google Search with a JSON API. This repo has working Python examples for DataGuru's Google Search scraper APIs: Google Images, Google News, Google Search and Google Shopping.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0022 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.005 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Google Search APIs
 
@@ -10,8 +10,8 @@ Scrape Google Search with a JSON API. This repo has working Python examples for 
 | --- | --- | --- | --- |
 | [Google Images](#google-images) | Search Google Images by keyword or image URL and extract image results, thumbnails, sources, and dimensions. | $0.005 | [https://dataguru.cc/apis/google-images/](https://dataguru.cc/apis/google-images/) |
 | [Google News](#google-news) | Search Google News articles with headlines, publishers, links, timestamps, and images. | $0.005 | [https://dataguru.cc/apis/google-news/](https://dataguru.cc/apis/google-news/) |
-| [Google Search](#google-search) | Run a Google web search and get the organic results with titles, links and snippets. | $0.0022 | [https://dataguru.cc/apis/google-search/](https://dataguru.cc/apis/google-search/) |
-| [Google Shopping](#google-shopping) | Search Google Shopping for products, prices, merchants, ratings, reviews, and stock availability. | $0.005 | [https://dataguru.cc/apis/google-shopping/](https://dataguru.cc/apis/google-shopping/) |
+| [Google Search](#google-search) | Run a Google web search and get the organic results with titles, links and snippets. | $0.0058 | [https://dataguru.cc/apis/google-search/](https://dataguru.cc/apis/google-search/) |
+| [Google Shopping](#google-shopping) | Search Google Shopping for products, prices, merchants, ratings, reviews, and stock availability. | $0.015 | [https://dataguru.cc/apis/google-shopping/](https://dataguru.cc/apis/google-shopping/) |
 
 ## Quick start
 
@@ -352,7 +352,7 @@ Values are type placeholders from the API's published schema, not real data.
 Run a Google web search and get the organic results with titles, links and snippets.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/search`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0058 per request ($5.80 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-search/
 - Documentation: https://dataguru.cc/documentation/google-search/
@@ -504,7 +504,7 @@ Values are type placeholders from the API's published schema, not real data.
 Search Google Shopping for products, prices, merchants, ratings, reviews, and stock availability.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/shopping`
-- Price: $0.005 per successful request ($5.00 per 1,000)
+- Price: $0.015 per request ($15.00 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-shopping/
 - Documentation: https://dataguru.cc/documentation/google-shopping/
