@@ -1,10 +1,10 @@
 """Google Search scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's Google Search APIs and prints the JSON they return:
-  - Google Images: $0.005 per successful request ($5.00 per 1,000)
-  - Google News: $0.005 per successful request ($5.00 per 1,000)
-  - Google Search: $0.0058 per request ($5.80 per 1,000)
-  - Google Shopping: $0.015 per request ($15.00 per 1,000)
+  - Google Images: $0.0021 per successful request ($2.10 per 1,000)
+  - Google News: $0.0021 per successful request ($2.10 per 1,000)
+  - Google Search: $0.0024 per request ($2.40 per 1,000)
+  - Google Shopping: $0.0021 per successful request ($2.10 per 1,000)
 
 Setup:
     pip install -r requirements.txt
