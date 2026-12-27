@@ -47,7 +47,7 @@ Search Google Images by keyword or image URL and extract image results, thumbnai
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/images`
 - Price: $0.0021 per successful request ($2.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-images/
 - Documentation: https://dataguru.cc/documentation/google-images/
 
@@ -142,7 +142,7 @@ Search Google News articles with headlines, publishers, links, timestamps, and i
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/news`
 - Price: $0.0021 per successful request ($2.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-news/
 - Documentation: https://dataguru.cc/documentation/google-news/
 
@@ -353,7 +353,7 @@ Run a Google web search and get the organic results with titles, links and snipp
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/search`
 - Price: $0.0024 per request ($2.40 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-search/
 - Documentation: https://dataguru.cc/documentation/google-search/
 
@@ -505,7 +505,7 @@ Search Google Shopping for products, prices, merchants, ratings, reviews, and st
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/google/shopping`
 - Price: $0.0021 per successful request ($2.10 per 1,000)
-- Rate limit: 60 requests/minute
+- Rate limit: 100 requests/minute
 - Page and live playground: https://dataguru.cc/apis/google-shopping/
 - Documentation: https://dataguru.cc/documentation/google-shopping/
 
